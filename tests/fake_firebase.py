@@ -5,6 +5,7 @@
 """
 from __future__ import annotations
 
+import copy
 import json
 import threading
 import time
@@ -188,7 +189,7 @@ class FakeFirebase:
 
                 try:
                     query = "orderBy" in q
-                    cur = self._query(fb.get(path), q)
+                    cur = copy.deepcopy(self._query(fb.get(path), q))   # 複製一份：不然送出後資料被改，last 會跟著變，那次更新就漏掉
                     emit("put", {"path": "/", "data": cur or None})
                     if query:
                         sent |= set(cur or {})
