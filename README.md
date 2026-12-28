@@ -1,6 +1,6 @@
 # 🐶 臘腸狗桌寵 Dachshund Pet
 
-Windows 桌寵：會在整個螢幕上 8 方向亂逛的臘腸狗。（目前版本 v0.4.2）
+Windows 桌寵：會在整個螢幕上 8 方向亂逛的臘腸狗。（目前版本 v0.5.0）
 
 ## 執行
 
@@ -95,7 +95,7 @@ py main.py
 - 本機資料：`%APPDATA%\DachshundPet\cloud.json`
 - Firebase Realtime Database（免費方案）。安全規則 `firebase/database.rules.json` 由 `tools/build_rules.py` 產生
 
-## v0.5 大便、掃把、零食碗 💩🧹（製作中）
+## v0.5 大便、掃把、零食碗 💩🧹
 
 | 功能 | 怎麼用 |
 |---|---|
